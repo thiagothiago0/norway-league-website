@@ -10,13 +10,94 @@ header {
     width: 100%;
     height: 200px;
 }
-nav {
+.escudos {
     background: black;
     width: 100%;
     height: 50px;
+}
+.container-escudos {
+    margin-left: 500px;
+}
+.container-escudos img{
+    margin-top: 20px;
+    margin-left: 10px;
+    height: 35px;
+    width: 35px;
+  
 }
 header img {
     width: 100px;
     height: 70px;
     margin-left: 20px;
+    
+}
+
+#menu {
+    margin-left: 1100px;
+}
+
+
+.banner {
+    text-align: center;
+}
+
+.banner img {
+    width: 100%;
+    height: 500px;
+}
+.banner h1 small {
+    padding: 5px;
+}
+
+footer {
+   
+    width: 100%;
+    height: 150px; 
+    background: #090979;
+    
+    
+}
+
+footer img {
+    width: 200px;
+    height: 100px;
+    margin-left: 15px;
+    
+}
+
+#registro {
+    background: #090979;
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-around;
+    margin-bottom: 10px;
+    margin-top: 5px;
+    
+}
+#registro h3 {
+    color: #fff;
+}
+
+.container-socials {
+    margin-left: 600px;
+    width: 50%;
+    height: 50px;
+    background: #090979;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: space-around;
+
+}
+p svg {
+    color: #fff;
+    margin: 5px;
+}
+.container-socials a {
+    text-decoration: none;
+    color: aliceblue;
+}
+.container-socials h3 {
+    font-size: 20px;
+    color: aliceblue;
 }
