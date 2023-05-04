@@ -1,3 +1,13 @@
+@font-face {
+    font-family: 'OpenSans';
+    src: url("fonts/Open_Sans/OpenSans-Regular.tff");
+    font-size: 1em;
+}
+@font-face {
+    font-family: 'OpenSans';
+    src: url("fonts/Open_Sans/OpenSans-Light.tff");
+    font-size: 1em;
+}
 *{
     box-sizing: border-box;
 }
@@ -14,7 +24,9 @@ header {
     background: black;
     width: 100%;
     height: 50px;
+  
 }
+
 .container-escudos {
     margin-left: 500px;
 }
@@ -23,7 +35,15 @@ header {
     margin-left: 10px;
     height: 35px;
     width: 35px;
+    -moz-transition: all 0.5s;
+    -webkit-transition: all 0.5s;
+    transition: all 0.5s;
   
+}
+.container-escudos img:hover {
+    -moz-transform: scale(1.2);
+    -webkit-transform: scale(1.2);
+    transform: scale(1.2);
 }
 header img {
     width: 100px;
@@ -41,15 +61,44 @@ header img {
     text-align: center;
 }
 
-.banner img {
-    width: 100%;
+#news {
+   width: 868px;
+   height: 500px;
+   display: flex;
+   align-items: center;
+   margin: 0 auto;
+   padding: 0 auto;
+}
+#news img {
+    width: 600px;
     height: 500px;
+    margin: 0 auto;
+   padding: 0 auto;
+}
+.container-news {
+    display: flex;
+    justify-content: space-around;
+    margin: 0 auto;
+    padding: 0 auto;
+    
+}
+.container-news h5 {
+    color: black;
+    background-color: #fff;
+    font-family: 'OpenSans-Regular';
+}
+.container-news p {
+    color: black;
+    background-color: #fff;
+    font-family: 'OpenSans-Light';
 }
 .banner h1 small {
     padding: 5px;
 }
 
 footer {
+
+    margin-top: 30px;
    
     width: 100%;
     height: 150px; 
@@ -101,3 +150,4 @@ p svg {
     font-size: 20px;
     color: aliceblue;
 }
+
